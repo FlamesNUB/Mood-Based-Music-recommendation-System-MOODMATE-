@@ -1,0 +1,2 @@
+client id aaec86702bff4ab8b7963e1882d0f4dd
+client secret 7ca5aa3cb8c6470e9816cd2fc7da87e6
